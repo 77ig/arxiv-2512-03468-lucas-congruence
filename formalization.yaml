@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Adjacent Prime-Power Congruences for Lucas V Sequences"
+  description: >-
+    Self-contained pure-Init Lean 4.35.0 kernel proof of Corollary 2.4(c) of Ross, Shen, and Cai (arXiv:2512.03468): for any integers P, Q, any prime p, any k >= 0, and any n >= 1, p^(k+1) divides V_{p^(k+1) n}(P, Q) - V_{p^k n}(P, Q).
+  authors:
+    - name: "77ig"
+      github: "77ig"
+  license: "MIT"
+  responsible_maintainers:
+    - name: "77ig"
+      github: "77ig"
+
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11B39"
+    - "11A07"
+
+sources:
+  - title: "Cyclotomic Congruences and Lucas Sequences"
+    authors:
+      - name: "Tyler Ross"
+      - name: "Zhongyan Shen"
+      - name: "Tianxin Cai"
+    id: "arXiv:2512.03468"
+    type: "paper"
+    relationship: "formalizes"
+
+status:
+  scope: >-
+    Complete self-contained formalization of Corollary 2.4(c) of Ross, Shen, and Cai (arXiv:2512.03468) using only Init.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  review:
+    status: "self-assessed"
+    reviewers:
+      - "77ig"
+    notes: "Compiled cleanly under Lean 4.35.0 (Init only)."

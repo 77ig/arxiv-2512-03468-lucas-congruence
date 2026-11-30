@@ -1,0 +1,9 @@
+name = "arxiv_2512_03468_lucas_congruence"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
